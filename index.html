@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Deeksha Mishra | Web Developer Portfolio</title>
+  
+  <!-- Meta Tags for SEO -->
+  <meta name="description" content="Personal Portfolio of Deeksha Mishra, a passionate Web Developer specializing in HTML5, CSS3, JavaScript, and Bootstrap 5.">
+  <meta name="keywords" content="Deeksha Mishra, Web Developer, Front-end Developer, Portfolio, HTML5, CSS3, JavaScript, Bootstrap 5">
+  <meta name="author" content="Deeksha Mishra">
+  
+  <!-- Pre-Theme Script (Prevents flash of light mode in dark mode) -->
+  <script>
+    (function () {
+      const savedTheme = localStorage.getItem('theme') || 'light';
+      document.documentElement.setAttribute('data-theme', savedTheme);
+    })();
+  </script>
+
+  <!-- Bootstrap 5 CSS CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  
+  <!-- Bootstrap Icons CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-bs-spy="scroll" data-bs-target="#navbarNav" data-bs-offset="100">
+
+  <!-- Ambient Glow Blobs -->
+  <div class="ambient-blob blob-1"></div>
+  <div class="ambient-blob blob-2"></div>
+
+  <!-- --- Header / Navigation Bar --- -->
+  <nav class="navbar navbar-expand-lg navbar-custom fixed-top" id="mainNav">
+    <div class="container">
+      <a class="navbar-brand navbar-brand-custom" href="#hero">
+        &lt;Deeksha.M/&gt;
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto align-items-center">
+          <li class="nav-item">
+            <a class="nav-link active" href="#hero">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#about">About</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#skills">Skills</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#projects">Projects</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#contact">Contact</a>
+          </li>
+          <li class="nav-item">
+            <button class="theme-toggle-btn" id="themeToggle" aria-label="Toggle dark mode">
+              <i class="bi bi-moon-fill" id="themeIcon"></i>
+            </button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- --- Hero Section --- -->
+  <header id="hero" class="hero-section">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-lg-10 col-xl-8">
+          <div class="reveal reveal-slide-up">
+            <span class="hero-badge">
+              <i class="bi bi-rocket-takeoff-fill me-2"></i> Available for Opportunities
+            </span>
+          </div>
+          <h1 class="hero-title reveal reveal-slide-up delay-1">
+            Hi, I'm <span class="text-gradient">Deeksha Mishra</span>
+          </h1>
+          <h2 class="h1 mb-4 reveal reveal-slide-up delay-2 fw-semibold">
+            A Creative <span class="text-gradient">Web Developer</span>.
+          </h2>
+          <p class="hero-subtitle reveal reveal-slide-up delay-3">
+            I craft clean, responsive, and engaging user interfaces using modern web standards. Obsessed with clean aesthetics, interactive designs, and performance optimization.
+          </p>
+          <div class="d-flex flex-wrap gap-3 reveal reveal-slide-up delay-4">
+            <a href="#projects" class="btn-custom btn-gradient">
+              <span>View Projects</span>
+              <i class="bi bi-arrow-right"></i>
+            </a>
+            <a href="assets/resume.txt" download="Deeksha_Mishra_Resume.txt" class="btn-custom btn-outline-custom" id="resumeBtn">
+              <i class="bi bi-download"></i>
+              <span>Download Resume</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- --- About Section --- -->
+  <section id="about" class="section-padding">
+    <div class="container">
+      <div class="row mb-5 text-center reveal reveal-slide-up">
+        <div class="col-lg-8 mx-auto">
+          <h2 class="section-title text-gradient">About Me</h2>
+          <p class="section-subtitle">A brief introduction to my background, approach to development, and core philosophy.</p>
+        </div>
+      </div>
+      
+      <div class="row g-4 align-items-center">
+        <div class="col-lg-7 reveal reveal-slide-left">
+          <div class="about-card">
+            <h3 class="mb-4">Who I Am</h3>
+            <p class="text-secondary mb-3">
+              I am a passionate Web Developer with a strong focus on crafting user-centric front-end interfaces. I enjoy transforming complex problems into simple, beautiful, and intuitive designs that provide rich user experiences.
+            </p>
+            <p class="text-secondary mb-4">
+              My core philosophy centers around writing clean, semantic, and modular code that is easily maintainable and highly scalable. Using tools like Bootstrap 5 alongside vanilla CSS and JS, I strive to achieve responsive excellence on screens of every dimension.
+            </p>
+            <div class="row g-3">
+              <div class="col-sm-6">
+                <div class="d-flex align-items-center gap-2">
+                  <i class="bi bi-check-circle-fill text-primary"></i>
+                  <span class="fw-semibold">Semantic HTML5 Structure</span>
+                </div>
+              </div>
+              <div class="col-sm-6">
+                <div class="d-flex align-items-center gap-2">
+                  <i class="bi bi-check-circle-fill text-primary"></i>
+                  <span class="fw-semibold">Modern Responsive Styles</span>
+                </div>
+              </div>
+              <div class="col-sm-6">
+                <div class="d-flex align-items-center gap-2">
+                  <i class="bi bi-check-circle-fill text-primary"></i>
+                  <span class="fw-semibold">Performant JavaScript Logic</span>
+                </div>
+              </div>
+              <div class="col-sm-6">
+                <div class="d-flex align-items-center gap-2">
+                  <i class="bi bi-check-circle-fill text-primary"></i>
+                  <span class="fw-semibold">Git & Version Control</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="col-lg-5 reveal reveal-slide-right">
+          <div class="row g-4">
+            <div class="col-6">
+              <div class="stat-item">
+                <div class="stat-number">HTML5</div>
+                <div class="stat-label">Structure</div>
+              </div>
+            </div>
+            <div class="col-6">
+              <div class="stat-item">
+                <div class="stat-number">CSS3</div>
+                <div class="stat-label">Styling</div>
+              </div>
+            </div>
+            <div class="col-6">
+              <div class="stat-item">
+                <div class="stat-number">JS</div>
+                <div class="stat-label">Interactivity</div>
+              </div>
+            </div>
+            <div class="col-6">
+              <div class="stat-item">
+                <div class="stat-number">B5</div>
+                <div class="stat-label">Responsive</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- --- Skills Section --- -->
+  <section id="skills" class="section-padding">
+    <div class="container">
+      <div class="row mb-5 text-center reveal reveal-slide-up">
+        <div class="col-lg-8 mx-auto">
+          <h2 class="section-title text-gradient">My Skillset</h2>
+          <p class="section-subtitle">The tools, technologies, and workflows I specialize in to bring digital creations to life.</p>
+        </div>
+      </div>
+      
+      <div class="row g-4">
+        <!-- HTML5 Skill -->
+        <div class="col-6 col-md-4 col-lg-2 reveal reveal-fade">
+          <div class="skill-card">
+            <div class="skill-icon-wrapper">
+              <i class="bi bi-filetype-html"></i>
+            </div>
+            <h3 class="skill-name">HTML5</h3>
+            <span class="skill-level">Advanced</span>
+          </div>
+        </div>
+        
+        <!-- CSS3 Skill -->
+        <div class="col-6 col-md-4 col-lg-2 reveal reveal-fade delay-1">
+          <div class="skill-card">
+            <div class="skill-icon-wrapper">
+              <i class="bi bi-filetype-css"></i>
+            </div>
+            <h3 class="skill-name">CSS3</h3>
+            <span class="skill-level">Advanced</span>
+          </div>
+        </div>
+        
+        <!-- JavaScript Skill -->
+        <div class="col-6 col-md-4 col-lg-2 reveal reveal-fade delay-2">
+          <div class="skill-card">
+            <div class="skill-icon-wrapper">
+              <i class="bi bi-braces-asterisk"></i>
+            </div>
+            <h3 class="skill-name">JavaScript</h3>
+            <span class="skill-level">Intermediate</span>
+          </div>
+        </div>
+        
+        <!-- Bootstrap 5 Skill -->
+        <div class="col-6 col-md-4 col-lg-2 reveal reveal-fade delay-3">
+          <div class="skill-card">
+            <div class="skill-icon-wrapper">
+              <i class="bi bi-bootstrap-fill"></i>
+            </div>
+            <h3 class="skill-name">Bootstrap 5</h3>
+            <span class="skill-level">Advanced</span>
+          </div>
+        </div>
+        
+        <!-- Git Skill -->
+        <div class="col-6 col-md-4 col-lg-2 reveal reveal-fade delay-4">
+          <div class="skill-card">
+            <div class="skill-icon-wrapper">
+              <i class="bi bi-git"></i>
+            </div>
+            <h3 class="skill-name">Git</h3>
+            <span class="skill-level">Intermediate</span>
+          </div>
+        </div>
+        
+        <!-- GitHub Skill -->
+        <div class="col-6 col-md-4 col-lg-2 reveal reveal-fade delay-4">
+          <div class="skill-card">
+            <div class="skill-icon-wrapper">
+              <i class="bi bi-github"></i>
+            </div>
+            <h3 class="skill-name">GitHub</h3>
+            <span class="skill-level">Advanced</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- --- Projects Section --- -->
+  <section id="projects" class="section-padding">
+    <div class="container">
+      <div class="row mb-5 text-center reveal reveal-slide-up">
+        <div class="col-lg-8 mx-auto">
+          <h2 class="section-title text-gradient">Featured Projects</h2>
+          <p class="section-subtitle">A showcase of select applications I have designed and built from scratch.</p>
+        </div>
+      </div>
+      
+      <div class="row g-4">
+        <!-- Project 1: Portfolio Website -->
+        <div class="col-md-6 reveal reveal-slide-left">
+          <div class="project-card">
+            <div class="project-body">
+              <div>
+                <span class="project-tag">HTML5</span>
+                <span class="project-tag">CSS3</span>
+                <span class="project-tag">JavaScript</span>
+                <span class="project-tag">Bootstrap 5</span>
+              </div>
+              <h3 class="project-title">Portfolio Website</h3>
+              <p class="project-text">
+                A fully responsive, performant personal portfolio website designed from scratch. It features customized linear gradient variables for color themes, smooth cross-platform grid spacing, native theme switching, light/dark transition animations, custom forms, and lazy scroll-triggered element revelations.
+              </p>
+              <div class="project-links mt-auto">
+                <a href="#hero" class="project-link">
+                  <i class="bi bi-box-arrow-up-right"></i> Live Demo
+                </a>
+                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="project-link">
+                  <i class="bi bi-github"></i> View Source
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Project 2: To-Do List Web Application -->
+        <div class="col-md-6 reveal reveal-slide-right">
+          <div class="project-card">
+            <div class="project-body">
+              <div>
+                <span class="project-tag">HTML5</span>
+                <span class="project-tag">CSS3</span>
+                <span class="project-tag">JavaScript</span>
+                <span class="project-tag">LocalStorage</span>
+              </div>
+              <h3 class="project-title">To-Do List Web Application</h3>
+              <p class="project-text">
+                A streamlined task management app featuring rich interactive lists. Users can add, edit inline, mark as complete, or filter items. Leveraging `window.localStorage` synchronization, tasks persist natively inside the user's browser, maintaining state across session restarts.
+              </p>
+              <div class="project-links mt-auto">
+                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="project-link">
+                  <i class="bi bi-box-arrow-up-right"></i> Live Demo
+                </a>
+                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="project-link">
+                  <i class="bi bi-github"></i> View Source
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- --- Contact Section --- -->
+  <section id="contact" class="section-padding">
+    <div class="container">
+      <div class="row mb-5 text-center reveal reveal-slide-up">
+        <div class="col-lg-8 mx-auto">
+          <h2 class="section-title text-gradient">Get In Touch</h2>
+          <p class="section-subtitle">Have a project in mind, a job opportunity, or just want to say hi? Feel free to reach out!</p>
+        </div>
+      </div>
+      
+      <div class="row g-4">
+        <div class="col-lg-5 reveal reveal-slide-left">
+          <div class="contact-info-card">
+            <h3>Contact Information</h3>
+            <p class="mb-4">Fill out the form and I'll get back to you as soon as possible. Alternatively, feel free to use the links below.</p>
+            
+            <ul class="contact-info-list">
+              <li>
+                <div class="contact-info-icon">
+                  <i class="bi bi-person-fill"></i>
+                </div>
+                <span>Deeksha Mishra</span>
+              </li>
+              <li>
+                <div class="contact-info-icon">
+                  <i class="bi bi-envelope-fill"></i>
+                </div>
+                <span>deeksha.mishra@example.com</span>
+              </li>
+              <li>
+                <div class="contact-info-icon">
+                  <i class="bi bi-geo-alt-fill"></i>
+                </div>
+                <span>India</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+        
+        <div class="col-lg-7 reveal reveal-slide-right">
+          <div class="contact-form">
+            <form id="contactForm" novalidate>
+              <div class="form-group-custom">
+                <label for="contactName" class="form-label-custom">Full Name</label>
+                <input type="text" class="form-control form-control-custom w-100" id="contactName" placeholder="Your name..." required>
+                <div class="invalid-feedback-custom" id="nameError">Please enter your name.</div>
+              </div>
+              
+              <div class="form-group-custom">
+                <label for="contactEmail" class="form-label-custom">Email Address</label>
+                <input type="email" class="form-control form-control-custom w-100" id="contactEmail" placeholder="name@example.com" required>
+                <div class="invalid-feedback-custom" id="emailError">Please enter a valid email address.</div>
+              </div>
+              
+              <div class="form-group-custom">
+                <label for="contactMessage" class="form-label-custom">Message</label>
+                <textarea class="form-control form-control-custom w-100" id="contactMessage" rows="5" placeholder="Write your message here..." required></textarea>
+                <div class="invalid-feedback-custom" id="messageError">Please write a message.</div>
+              </div>
+              
+              <button type="submit" class="btn-custom btn-gradient w-100 justify-content-center">
+                <span>Send Message</span>
+                <i class="bi bi-send-fill"></i>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- --- Footer --- -->
+  <footer class="footer-custom text-center">
+    <div class="container">
+      <div class="social-links">
+        <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="GitHub">
+          <i class="bi bi-github"></i>
+        </a>
+        <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="LinkedIn">
+          <i class="bi bi-linkedin"></i>
+        </a>
+        <a href="mailto:deeksha.mishra@example.com" class="social-icon" aria-label="Email">
+          <i class="bi bi-envelope-fill"></i>
+        </a>
+      </div>
+      <p class="footer-text mb-0">
+        &copy; 2026 Deeksha Mishra. All rights reserved. Created with <i class="bi bi-heart-fill text-danger mx-1"></i> using Bootstrap 5.
+      </p>
+    </div>
+  </footer>
+
+  <!-- --- Scroll to Top Button --- -->
+  <button id="scrollToTop" class="scroll-to-top" aria-label="Scroll to top">
+    <i class="bi bi-arrow-up"></i>
+  </button>
+
+  <!-- Bootstrap 5 Bundle JS CDN (includes Popper.js) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  
+  <!-- Custom JavaScript Logic -->
+  <script src="js/script.js"></script>
+</body>
+</html>

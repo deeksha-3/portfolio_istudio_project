@@ -1,0 +1,40 @@
+======================================================================
+DEEKSHA MISHRA - WEB DEVELOPER
+======================================================================
+Email: deeksha.mishra@example.com | India
+Web: https://github.com/deeksha-mishra
+
+----------------------------------------------------------------------
+PROFESSIONAL SUMMARY
+----------------------------------------------------------------------
+Passionate and detail-oriented Web Developer specializing in front-end
+technologies, including HTML5, CSS3, JavaScript (ES6+), and Bootstrap 5.
+Skilled in building responsive, accessible, and performant web 
+interfaces with clean styling and smooth user-centric interactions.
+
+----------------------------------------------------------------------
+TECHNICAL SKILLS
+----------------------------------------------------------------------
+* Front-End: HTML5, CSS3, JavaScript (ES6+), Bootstrap 5, Sass
+* Tooling & Version Control: Git, GitHub, VS Code, Chrome DevTools
+* Methodologies: Responsive Web Design, Mobile-First Design, SEO, Web Accessibility (WCAG)
+
+----------------------------------------------------------------------
+PROJECTS
+----------------------------------------------------------------------
+1. Portfolio Website (HTML5, CSS3, JS, Bootstrap 5)
+   - Created a modern, image-free responsive portfolio website.
+   - Built a sleek, custom CSS theme with variables for instant 
+     light/dark mode toggle.
+   - Integrated scroll reveal animations and a responsive validation form.
+
+2. To-Do List Web Application (HTML5, CSS3, JS, LocalStorage)
+   - Developed a responsive client-side task manager.
+   - Built full CRUD operations: add, edit inline, delete, and mark complete.
+   - Set up automatic LocalStorage syncing to retain user task states.
+
+----------------------------------------------------------------------
+EDUCATION
+----------------------------------------------------------------------
+* Bachelor of Technology in Computer Science & Engineering
+======================================================================
